@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Luma Couto Doceria | Asa Sul, Brasília</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--am:#2b0c3a;--am2:#4a1259;--ou:#c9a24a;--ouf:#8a6414;--ve:#d8353f;--cr:#fbf3e8;--tx:#2b0c3a;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,sans-serif;background:var(--cr);color:var(--tx);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Prata,serif;font-weight:400;line-height:1.08}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--m)}
+section{padding:72px 0}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--ve);color:#fff;font-weight:800;text-decoration:none;border:2px solid var(--ve);clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%)}
+.bt.ou{background:var(--ou);border-color:var(--ou);color:var(--am)}
+.rot{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--ve);margin-bottom:14px}
+.esc .rot{color:var(--ou)}
+.esc{background:var(--am);color:var(--cr)}
+/* topo */
+.topo{background:var(--am);color:var(--cr);padding:0;position:relative}
+.topo .foto{aspect-ratio:3/2.2;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .corpo{padding:40px var(--m) 52px;max-width:1160px;margin:0 auto}
+.topo h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--ou)}
+.topo p{max-width:520px;margin-bottom:26px;font-size:18px}
+.friso{height:14px;background:repeating-linear-gradient(135deg,var(--ou) 0 2px,transparent 2px 10px)}
+.nota{background:var(--ou);color:var(--am);padding:20px 0;font-weight:800}
+.nota .w{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline;justify-content:center}
+.nota b{font-family:Prata,serif;font-weight:400;font-size:38px}
+/* vitrine */
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;margin-top:34px}
+.card{background:#fff;border:2px solid var(--ou);box-shadow:8px 8px 0 var(--am2);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/4.4;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.card h3{font-size:28px}
+.card p{color:#4a3a55}
+.card .bt{margin-top:8px}
+/* casa */
+.casa{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa .pic{aspect-ratio:4/5;overflow:hidden;border:2px solid var(--ou)}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa h2{font-size:clamp(32px,8vw,48px);margin-bottom:16px}
+.casa p+p{margin-top:12px}
+.frase{background:var(--ve);color:#fff;padding:64px 0;text-align:center}
+.frase p{font-family:Prata,serif;font-size:clamp(28px,7vw,50px);line-height:1.2;max-width:820px;margin:0 auto}
+.gal{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+.gal .pic{aspect-ratio:1/1;overflow:hidden;border:2px solid var(--ou)}
+.gal .pic img{width:100%;height:100%;object-fit:cover}
+.dep{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;margin-top:30px}
+.dep blockquote{border:2px solid var(--ou);padding:28px 24px;font-size:18px}
+.dep cite{display:block;margin-top:16px;font-style:normal;font-weight:800;color:var(--ou)}
+h2.s{font-size:clamp(32px,8vw,52px)}
+/* pedido */
+form[data-pedido]{margin-top:28px;background:#fff;border:2px solid var(--am);padding:26px 22px;box-shadow:8px 8px 0 var(--ou);max-width:720px}
+fieldset{border:0;padding:0}legend{font-family:Prata,serif;font-size:26px;margin-bottom:14px}
+fieldset{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+legend{grid-column:1/-1}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 14px;border:2px solid var(--am);background:#fff;font-weight:600}
+form label:has(input[type=checkbox]:checked){background:var(--am);color:var(--cr)}
+form label:has(:focus-visible){outline:3px solid var(--ve);outline-offset:2px}
+form>label{display:block;margin:20px 0 8px;font-weight:800}
+form input[type=text]{border:2px solid var(--am);padding:0 14px;background:#fff;color:var(--am);font-family:inherit}
+[data-msg]{margin:18px 0;padding:14px;background:var(--cr);border-left:6px solid var(--ve)}
+/* duvidas */
+details{border-bottom:2px solid var(--ou);padding:6px 0}
+summary{font-weight:800;font-size:18px}
+details p{padding:4px 0 18px;max-width:640px}
+.duv{max-width:760px;margin-top:26px}
+.hor{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;margin-top:26px}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--ou)}
+
+footer{background:var(--am);color:var(--cr);padding:30px 0 120px;text-align:center;font-size:15px;border-top:2px solid var(--ou)}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .bt{width:100%}
+@media(min-width:800px){
+ section{padding:100px 0}
+ .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .corpo{padding:80px 56px;align-self:center;margin:0;max-width:none}
+ .grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .casa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dep{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hor{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo"><div class="foto"><img src="img/hero.jpg" alt="Vitrine de bolos e tortas da Luma Couto Doceria"></div>
+<div class="corpo"><p class="rot" data-abre="0" style="color:var(--ou)">Doceria · Asa Sul, Brasília</p><h1 data-abre="1">Luma Couto <em>Doceria</em></h1>
+<p data-abre="2">Bolos, tortas e a barra Chocolate Selection. Escolha o que quer e chame a gente no WhatsApp.</p>
+<div data-abre="3" data-cta-topo><a data-btn class="bt ou" href="https://wa.me/5561981673535?text=Oi%2C%20Luma%20Couto%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="friso"></div>
+<div class="nota"><div class="w"><b>4,8</b><span>nota no Google</span><span>201 avaliações</span></div></div>
+<section id="vitrine"><div class="w"><p class="rot">Da vitrine</p><h2 class="s">Escolha o seu</h2>
+<div class="grade"><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo-flores.jpg" alt="Bolo com flores" loading="lazy"></div><div class="tx"><h3>Bolo com flores</h3><p>Bolo decorado com flores amarelas e frisos de biscoito na lateral.</p><a data-btn class="bt" href="https://wa.me/5561981673535?text=Oi%2C%20Luma%20Couto%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bolo%20com%20flores.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/barra.jpg" alt="Chocolate Selection" loading="lazy"></div><div class="tx"><h3>Chocolate Selection</h3><p>A barra na caixa roxa e dourada da casa, com recheio verde de pistache.</p><a data-btn class="bt" href="https://wa.me/5561981673535?text=Oi%2C%20Luma%20Couto%21%20Vim%20pelo%20site%20e%20quero%20a%20barra%20Chocolate%20Selection.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/torta-frutas.jpg" alt="Torta de frutas vermelhas" loading="lazy"></div><div class="tx"><h3>Torta de frutas vermelhas</h3><p>Creme por cima e frutas vermelhas, na bandeja dourada da vitrine.</p><a data-btn class="bt" href="https://wa.me/5561981673535?text=Oi%2C%20Luma%20Couto%21%20Vim%20pelo%20site%20e%20quero%20saber%20da%20torta%20de%20frutas%20vermelhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo-pistache.jpg" alt="Bolo de pistache" loading="lazy"></div><div class="tx"><h3>Bolo de pistache</h3><p>Coberto de pistache picado, direto da vitrine.</p><a data-btn class="bt" href="https://wa.me/5561981673535?text=Oi%2C%20Luma%20Couto%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bolo%20de%20pistache.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="esc" id="casa"><div class="w casa"><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Luma Couto Doceria na CLS 403" loading="lazy"></div></div>
+<div><p class="rot">A loja</p><h2>Na CLS 403, Asa Sul</h2><p>A porta de vidro e o letreiro da Luma Couto ficam no bloco B, loja 12.</p><p>Quem passa vê a vitrine de bolos logo na entrada.</p></div></div></section>
+<div class="frase"><div class="w"><p data-palavras>Tudo feito com extrema delicadeza e perfeição.</p></div></div>
+<section><div class="w"><p class="rot">Mais de perto</p><h2 class="s">Dentro da barra</h2>
+<div class="gal"><div data-entra="foto"><div class="pic"><img src="img/barra-aberta.jpg" alt="Barra de chocolate aberta mostrando o recheio verde" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/caixa.jpg" alt="Caixa roxa e dourada Chocolate Selection" loading="lazy"></div></div></div></div></section>
+<section class="esc"><div class="w"><p class="rot">Quem deu 5 estrelas</p><h2 class="s">Dito por quem comprou</h2>
+<div class="dep"><blockquote>“Encomendei um bolo indy e docinhos e não me arrependi! Estava tudo perfeito e delicioso. O bolo bem molhadinho e com o sabor do chocolate no ponto, nada enjoativo. Os docinhos também estavam maravilhosos!!! Em especial o de chocolate amargo. Eu super recomendo.”<cite>Luis S. · no Google</cite></blockquote>
+<blockquote>“Eu simplesmente sou apaixonada! Os bolos são fantásticos, o de nozes é perfeito! Tudo feito com extrema delicadeza e perfeição. É de comer com os olhos e não esquecer mais pelo paladar. As empadas💜… São um caso a parte, ofereça em reuniões, encontros e não falhe, porque são PERFEITAS!”<cite>Oberdan M. · no Google</cite></blockquote></div></div></section>
+<section id="pedido"><div class="w"><p class="rot">Monte o pedido</p><h2 class="s">O que vai hoje?</h2>
+<form data-pedido="5561981673535" data-oi="Oi, Luma Couto! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e como faço para retirar?">
+<fieldset><legend>Marque o que quer</legend>
+<label><input type="checkbox" value="o bolo com flores">Bolo com flores</label>
+<label><input type="checkbox" value="a barra Chocolate Selection" checked>Chocolate Selection</label>
+<label><input type="checkbox" value="a torta de frutas vermelhas">Torta de frutas</label>
+<label><input type="checkbox" value="o bolo de pistache">Bolo de pistache</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Luma Couto! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5561981673535" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="esc"><div class="w"><p class="rot">Dúvidas</p><h2 class="s">Antes de pedir</h2><div class="duv">
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no monte o pedido e envie. A mensagem chega pronta no WhatsApp da loja.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp, os valores são passados na conversa.</p></details>
+<details><summary>Dá para ir até a loja?</summary><p>Sim, a loja fica na CLS 403, bloco B, loja 12, Asa Sul. O horário está logo abaixo.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Encomenda de bolo?</summary><p>Pergunte no WhatsApp o que dá para encomendar.</p></details></div></div></section>
+<section id="horario"><div class="w"><p class="rot">Horário e endereço</p><h2 class="s">Venha nos visitar</h2>
+<div class="hor"><ul><li><span>Segunda a sexta</span><b>10h às 19h</b></li><li><span>Sábado</span><b>10h às 18h</b></li><li><span>Domingo</span><b>11h às 16h</b></li></ul>
+<div><p><b>Luma Couto Doceria</b><br>SHCS CLS 403, bloco B, loja 12<br>Asa Sul, Brasília - DF, 70236-510</p><p style="margin:18px 0"><a data-btn class="bt" href="https://wa.me/5561981673535?text=Oi%2C%20Luma%20Couto%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div></div></div></section>
+<footer><p>Luma Couto Doceria · Asa Sul, Brasília</p></footer>
+<div class="fixo" id="fixo"><a data-btn class="bt" href="https://wa.me/5561981673535?text=Oi%2C%20Luma%20Couto%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
